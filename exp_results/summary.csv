@@ -1,0 +1,5 @@
+exp_name,optimizer,lr,batch_size,augmentation,early_stopping,train_acc,val_acc,best_val_loss,best_epoch
+Exp1,SGD,0.01,64,False,False,0.9908,0.9926,0.0273,13
+Exp2,Adam,0.001,64,False,False,0.989,0.9943,0.0247,14
+Exp3,Adam,0.001,128,False,True,0.9846,0.991,0.0312,9
+Exp4,Adam,0.001,64,True,True,0.952,0.9905,0.0292,9

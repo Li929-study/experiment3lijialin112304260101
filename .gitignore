@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+flagged/
+gradio_packages/
+*.txt
+!requirements.txt
